@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const line =
-  "By 2030, CAPTCHAs won't ask you to click crosswalks—they'll ask you to make an impulsive, mildly regrettable purchase to prove you're human.";
+  'In 2030, your health premium jumps $40 mid-chew after your fridge camera catches you eating shredded cheese straight from the bag.';
 
 // Gate: entry.txt must be UTF-8 text of 1 to 160 characters.
 // Count code points, not bytes: the em dash is one character, three bytes.
